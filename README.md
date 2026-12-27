@@ -9,11 +9,11 @@ Personalização e desempenho para Windows, em um só programa.
 
 ## Baixar
 
-**[Baixar o KASS CORE para Windows](https://github.com/kasscore/kass-core/releases/download/v1.1.0/KASS_CORE_Instalador-1.1.0.exe)**
+**[Baixar o KASS CORE para Windows](https://github.com/kasscore/kass-core/releases/download/v1.1.1/KASS_CORE_Instalador-1.1.1.exe)**
 
 Windows 10 (1809) ou 11, de 64 bits. Português, inglês e espanhol. Depois de instalado, ele se atualiza sozinho.
 
-O Windows pode mostrar "Editor desconhecido", porque o programa ainda não tem certificado digital. Para conferir o arquivo, compare com o `SHA256.txt` da versão.
+O Windows pode mostrar "Editor desconhecido", porque o programa ainda não tem certificado digital. Para conferir o arquivo, compare com o arquivo `SHA256` da versão.
 
 ## Privacidade
 
